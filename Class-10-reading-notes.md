@@ -21,7 +21,7 @@ In addition to enhanced functionality for existing abilities, the new version al
 6. Ignoring empty blocks.  
 7. Hardware-accelerated compression. 
 
-The options in the new version of Veeam Backup Free Edition including options available in the paid editions are located [here.](https://www.veeam.com/veeam_backup_7_whats_new_en_wn.pdf)
+The options in the new version of Veeam Backup Free Edition including options available in the paid editions are located [here.](https://www.veeam.com/vm-backup-recovery-replication-software.html?ad=menu-products)
 
 ----
 ## Things I want to know more about
